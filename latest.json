@@ -1,0 +1,8 @@
+{
+  "versionCode": 158,
+  "versionName": "1.0.158",
+  "apk": "https://github.com/k3ntar303/pdfer-releases/raw/main/PDFer.apk",
+  "msi": "https://github.com/k3ntar303/pdfer-releases/raw/main/PDFer.msi",
+  "notes": "スマホのページ一覧「+追加」で複数ファイルをまとめて選べるように",
+  "quietUntilDay": 20791
+}
