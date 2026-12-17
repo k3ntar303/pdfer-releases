@@ -1,0 +1,8 @@
+{
+  "versionCode": 171,
+  "versionName": "1.0.171",
+  "apk": "https://github.com/k3ntar303/pdfer-releases/raw/main/PDFer.apk",
+  "msi": "https://github.com/k3ntar303/pdfer-releases/raw/main/PDFer.msi",
+  "notes": "電卓: 四捨五入・Esc で選ぶに戻らない・印が残る・文字が直せない を修正",
+  "quietUntilDay": 20804
+}
