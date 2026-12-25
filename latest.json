@@ -1,0 +1,8 @@
+{
+  "versionCode": 174,
+  "versionName": "1.0.174",
+  "apk": "https://github.com/k3ntar303/pdfer-releases/raw/main/PDFer.apk",
+  "msi": "https://github.com/k3ntar303/pdfer-releases/raw/main/PDFer.msi",
+  "notes": "消して保存しても復活する書き込みを修正(取り込んだ注釈が保存のたびに重なって増えていた)",
+  "quietUntilDay": 20812
+}
