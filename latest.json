@@ -1,0 +1,8 @@
+{
+  "versionCode": 176,
+  "versionName": "1.0.176",
+  "apk": "https://github.com/k3ntar303/pdfer-releases/raw/main/PDFer.apk",
+  "msi": "https://github.com/k3ntar303/pdfer-releases/raw/main/PDFer.msi",
+  "notes": "変更履歴の書式の誤りを修正(1.0.176)",
+  "quietUntilDay": 20815
+}
